@@ -1,0 +1,13 @@
+node_modules/
+*.log
+
+# Variáveis de ambiente (nunca commitar!)
+.env
+
+# Build do frontend
+frontend/dist/
+frontend/.vite/
+
+# OS
+.DS_Store
+Thumbs.db
